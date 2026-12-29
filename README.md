@@ -1,6 +1,6 @@
 # Moving 4 a.m.
 
-Can models of the body clock predict what night shifts do to people? Five published models, tested on ten groups of night workers whose melatonin was measured.
+Can models of the body clock predict what night shifts do to people? Five published models, tested on ten groups of people who did simulated night shifts and had their melatonin measured.
 
 **Page:** https://gennadiy0041.github.io/moving-4am/ (runs in the browser, nothing to install)
 

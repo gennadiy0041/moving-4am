@@ -1,7 +1,7 @@
 /* The body clock as a crowd of neurons.
    Single population model of Hannay, Booth and Forger (2019), J Biol Rhythms 34(6), doi 10.1177/0748730419878298.
    Parameter values as in the open package "circadian" (Arcascope, MIT licence). Written again here, checked against that package.
-   Four more published models stand next to it, because the comparison with real night workers decides which one to trust:
+   Four more published models stand next to it, because the comparison with real night shift studies decides which one to trust:
    Forger, Jewett, Kronauer (1999); Jewett, Forger, Kronauer (1999); St. Hilaire et al. (2007), which also counts sleep and
    waking; and the two population model of Hannay et al. (2019), with a group of neurons that sees light and one that does not.
    State of Hannay19: R how well the neurons keep time together (0 to 1), psi their mean phase (pi = low point), n the part of the light path in use.
