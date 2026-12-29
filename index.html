@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moving 4 a.m.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Five published models of the human body clock, tested against melatonin measured in ten groups of night workers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161513'/%3E%3Ccircle cx='20' cy='19' r='5' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3Cpath d='M5 8h22' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#fff;--ink:#161513;--soft:#5d5a53;--line:#dcd9d2;--faint:#f4f3ef;--cells:#c2410c;--swing:#1f5fbf;--light:#e0a100;--sleep:#c9c5bb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;font-variant-numeric:lining-nums}
+main{max-width:1040px;margin:0 auto;padding:0 20px 72px}
+h1{font-size:clamp(40px,8vw,84px);line-height:.98;letter-spacing:-.025em;font-weight:600;margin:52px 0 14px}
+h1+p{font-size:clamp(20px,2.6vw,27px);line-height:1.3;margin:0 0 30px;max-width:30em}
+h2{font-size:clamp(25px,3.2vw,34px);line-height:1.15;letter-spacing:-.012em;font-weight:600;margin:68px 0 12px;max-width:24em}
+h3{font-size:19px;margin:28px 0 4px;font-weight:600}
+p,ul{max-width:42em;margin:0 0 14px}ul{padding-left:1.15em}li{margin-bottom:6px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:#a39f95}a:hover{text-decoration-color:currentColor}
+.small{font-size:15px;color:var(--soft)}
+figure{margin:22px 0 10px}figcaption{font-size:15px;color:var(--soft);max-width:46em;margin-top:8px}
+svg{display:block;width:100%;height:auto;font:14px/1 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;fill:var(--ink);overflow:visible}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font:14px/1.4 "Segoe UI",system-ui,sans-serif;margin:0 0 10px;padding:0;list-style:none;max-width:none}
+.key li{display:flex;align-items:center;gap:8px;margin:0}
+.dot{width:11px;height:11px;border-radius:50%;flex:none}.ring{width:13px;height:13px;border-radius:50%;border:3px solid var(--ink);flex:none}.bar{width:20px;height:9px;flex:none}
+.pick{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;font:15px/1.3 "Segoe UI",system-ui,sans-serif;margin:18px 0 12px}
+label{display:block}.pick label>span{display:block;color:var(--soft);font-size:14px;margin-bottom:4px}
+select,button{font:inherit;color:inherit;background:var(--paper);border:1.5px solid var(--ink);border-radius:6px;padding:10px 12px;min-height:44px;max-width:100%}
+select{width:min(100%,430px)}button{cursor:pointer;background:var(--ink);color:var(--paper)}button:hover{background:#3a3732}
+input[type=range]{width:100%;accent-color:var(--ink);height:32px;margin:0}
+fieldset{border:0;padding:0;margin:0 0 12px;font:15px/1.35 "Segoe UI",system-ui,sans-serif;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 18px}
+fieldset[hidden]{display:none}fieldset label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}fieldset input{width:20px;height:20px;accent-color:var(--ink);flex:none}
+:focus-visible{outline:3px solid var(--swing);outline-offset:2px}
+.live{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:34px;align-items:start}
+.crowd p{font-size:15px;color:var(--soft);line-height:1.45}.crowd b{color:var(--ink);font-weight:600}
+@media(max-width:820px){.live{grid-template-columns:minmax(0,1fr)}.crowd{max-width:330px}}
+details{margin:8px 0 0;font:15px/1.45 "Segoe UI",system-ui,sans-serif}summary{cursor:pointer;color:var(--soft);padding:8px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-variant-numeric:lining-nums tabular-nums;font-size:14px}th,td{padding:6px 14px 6px 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:190px}th{font-weight:600}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:#fff;font:14px/1.4 "Segoe UI",system-ui,sans-serif;padding:7px 10px;border-radius:6px;max-width:270px;opacity:0;left:0;top:0}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Moving 4&nbsp;a.m.</h1>
+<p>Can models of the body clock predict what night shifts do to people? Five of them, tested on ten groups.</p>
+</header>
+
+<p>Deep in the brain, thousands of neurons in the suprachiasmatic nucleus keep the time of the body. Once a day this clock has a low point. In the groups shown here it was between 3 and half past 4 in the morning. Near it, <a href="https://doi.org/10.1152/ajpregu.1999.277.4.R1152">attention is at its weakest</a>. A night worker is awake exactly then, and tries to sleep when the clock says day. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2603486/">Work at night gets better</a> when the low point moves out of the shift and into bed.</p>
+<p>Light moves it. Mathematical models describe how, and researchers hope to use them to tell the body time of shift workers without a laboratory. I wanted to know how far to trust them. So I gave five published models the light of five real night shift studies and compared their answer with the melatonin that was measured in the saliva of the participants.</p>
+
+<h2 id="h-main"></h2>
+<figure><ul class="key" id="key1"></ul><div id="f1"></div>
+<figcaption>Left: one long light pulse in the laboratory. Measured value from Khalsa et al. 2003. The Hannay models were fitted to this experiment among others, so there it is no surprise. Right: average of the three groups measured after two or three simulated night shifts with bright light. Models start at each group's measured clock time. Nothing was fitted.</figcaption></figure>
+<p id="t-main"></p>
+<p>The direction of this error is not new. Stone et al. (2019) saw in 25 hospital workers that such a model "systematically underestimated" large delays. New here is the test on ten groups with scheduled bright light, with five models side by side, including the two built from a crowd of coupled neurons.</p>
+
+<h2>Watch the clock move, night by night</h2>
+<div class="pick">
+<label><span>Who</span><select id="who"></select></label>
+<button id="play" type="button">Play the nights</button>
+</div>
+<fieldset id="habits" hidden></fieldset>
+<div class="live">
+<div>
+<ul class="key" id="key2"></ul>
+<div id="f2"></div>
+<label class="small"><span id="nightlabel"></span><input type="range" id="night" min="0" max="8" step="1" aria-label="Night"></label>
+<p class="small" id="story" aria-live="polite"></p>
+</div>
+<div class="crowd"><div id="f3"></div><p id="crowdtext"></p></div>
+</div>
+
+<h2>All ten groups</h2>
+<figure><ul class="key" id="key3"></ul><div id="f4"></div>
+<figcaption>How many hours later the melatonin onset came at the end of the study. Ring: measured mean, with its standard error. Dots: the five models. Thin lines: the middle 90&nbsp;% of 300 runs in which the light levels that nobody recorded were drawn at random from a plausible range.</figcaption></figure>
+<details><summary>The numbers as a table</summary><div class="scroll" id="tab1"></div></details>
+<p id="t-groups"></p>
+
+<h2>What the models do agree on: the direction</h2>
+<p id="t-habits"></p>
+<figure><ul class="key" id="key4"></ul><div id="f5"></div>
+<figcaption>Sixteen plans with and without each habit, for three nights, two days off and four nights. Shown is the average change in hours that a habit brings. These are results inside the models, not measured in people.</figcaption></figure>
+
+<h2>Could the gap be our mistake?</h2>
+<p>I looked for it. After the result was known, I changed one assumption at a time and ran all groups again. Measured was a move of <span id="m37"></span> hours in the first two or three nights.</p>
+<div class="scroll" id="tab2"></div>
+<p id="t-why" style="margin-top:14px"></p>
+
+<h2>What this does not show</h2>
+<ul>
+<li>I did not measure anybody. The data are group averages from one research team in Chicago, 9 to 12 healthy young adults in each group, laboratory shifts, summer light.</li>
+<li>The light at home was not published hour by hour. I had to assume it. The assumptions were written down and committed before the comparison was run, but I already knew the measured values, so this is not a blind test.</li>
+<li>My first plan had one test and one model with neurons. That model failed it. The second test, the other three models and the checks of the gap were added after that, and the <a href="study/PROTOCOL.md">protocol</a> says so. It also lists an error of mine that I found and fixed.</li>
+<li>The models count lux. Eyes also react to colour, and people differ from each other.</li>
+<li>This is not medical advice and not a tool to plan your own light.</li>
+</ul>
+
+<h2>What follows from it</h2>
+<p>These models may help to compare two light plans, because all five point the same way. They should not tell a worker where the clock stands after the second or third night. For that, somebody has to measure, or the models have to learn from people who really work at night.</p>
+
+<h2>Method and sources</h2>
+<p>All five models were written again in one small file without dependencies, <a href="clock.js">clock.js</a>. Four of them give the same numbers as the open package <a href="https://github.com/Arcascope/circadian">circadian</a> after ten simulated days. The fifth follows the equations in its paper. The page runs the same code in your browser. Light plans, the 300 random runs and the checks are in <a href="study/">study</a>.</p>
+<ul class="small" id="sources">
+<li>Night shift data: Eastman CI, Smith MR. Final report, grant R01 OH003954, NIOSH. <a href="https://stacks.cdc.gov/view/cdc/218588">stacks.cdc.gov/view/cdc/218588</a>. Studies: Lee, Smith, Eastman 2006, <a href="https://doi.org/10.1080/07420520600827160">Chronobiol Int 23:859</a>; Smith, Eastman 2008, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2603486/">Sleep 31:1639</a>; Smith, Fogg, Eastman 2009, <a href="https://stacks.cdc.gov/view/cdc/200982">J Biol Rhythms 24:161</a>.</li>
+<li>Models: Hannay, Booth, Forger 2019, <a href="https://doi.org/10.1177/0748730419878298">J Biol Rhythms 34:658</a> (both neuron models). Forger, Jewett, Kronauer 1999, <a href="https://doi.org/10.1177/074873099129000867">J Biol Rhythms 14:533</a>. Jewett, Forger, Kronauer 1999, <a href="https://doi.org/10.1177/074873049901400608">J Biol Rhythms 14:493</a>. St. Hilaire et al. 2007, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3123888/">J Theor Biol 247:583</a>.</li>
+<li>Laboratory light: Khalsa et al. 2003, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2342968/">J Physiol 549:945</a>. Zeitzer et al. 2000, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2270041/">J Physiol 526:695</a>.</li>
+<li>Earlier test in hospital workers: Stone et al. 2019, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6667480/">Sci Rep 9:11032</a>. Four models compared with wearables: Huang et al. 2021, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8503830/">Sleep 44:zsab126</a>.</li>
+</ul>
+<footer class="small">
+<p>Made by Gennadiy Kozlov, final-year student of occupational safety in Kokshetau, Kazakhstan, for NeuroQuest, December 2026. Someone close to me works nights, and so do I.</p>
+<p>The code, the analysis and this text were made with an AI agent, Claude Code, under my direction. The numbers come from the scripts in this repository, not from the AI's memory. MIT licence. <a href="https://github.com/gennadiy0041/moving-4am">Code on GitHub</a></p>
+</footer>
+</main>
+<div id="tip" role="status"></div>
+<script src="clock.js"></script>
+<script src="study/days.js"></script>
+<script src="study/habits.js"></script>
+<script src="data.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

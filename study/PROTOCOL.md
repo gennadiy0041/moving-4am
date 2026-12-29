@@ -34,3 +34,24 @@ Controls: 23 minutes outside from 07:30 with light sunglasses (measured average 
 3. Benchmark: a rule without a model, "the clock moves by the average of the other five groups". If the model is not better than this, we say so.
 4. Uncertainty: 300 random draws from the ranges above (uniform in the logarithm). We show the middle 90 %.
 5. No light level is changed after the result is known. If something in the code turns out wrong, the fix is listed in this file.
+
+## Change 1, 30 December 2026, after the first run
+
+The first run (rules above, unchanged) gave an average error of 2.8 hours for Hannay 2019 and 1.7 hours for Forger 1999. The simple benchmark had 2.1 hours. So the model with neurons failed our own test. The numbers stay in the results.
+
+Because of this we added, openly after the fact:
+
+- three more published models (Jewett 1999, St. Hilaire 2007, Hannay 2019 with two populations), same light, same rules;
+- a second question: does a model move the clock correctly if it starts from the phase that was measured? The first test mixes two errors, a wrong phase before the first night and a wrong movement after it. In the second test each group starts on day 23 at its own measured baseline.
+
+No light level was changed.
+
+## Change 2, 30 December 2026: an error of ours
+
+The papers of Jewett and St. Hilaire put the low point of the body temperature later than the minimum of the model variable x: 0.8 hours after it (Jewett), 0.97 hours after a fixed phase angle (St. Hilaire). Our first version left this out, so both models started the second test at a wrong phase. Fixed. Hannay and Forger are not affected.
+
+## Change 3, 30 December 2026: added after the main result
+
+- `why.js`: ten assumptions changed one at a time, to look for a mistake of ours behind the gap.
+- `habits.js`: 16 plans with and without four habits. This is an experiment inside the models. It has no measured counterpart.
+- `lab.js`: the laboratory light pulses. Khalsa et al. 2003 is one of the data sets the models of Hannay were fitted to, so closeness there is expected. It shows that our code does what the models should do.
